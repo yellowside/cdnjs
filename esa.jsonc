@@ -1,0 +1,9 @@
+{
+  "name": "my-static-site",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./",
+    "notFoundStrategy": "404Page"
+  }
+}
